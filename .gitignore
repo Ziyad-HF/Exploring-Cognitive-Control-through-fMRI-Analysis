@@ -1,0 +1,16 @@
+# Neuroimaging data and outputs (do not commit data)
+*.nii
+*.nii.gz
+*.feat/
+*.gfeat/
+*.mgz
+subjList.txt
+TR_and_NumVolumes.csv
+t_Test_input.txt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
